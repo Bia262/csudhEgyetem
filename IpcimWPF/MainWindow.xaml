@@ -15,6 +15,6 @@
         <Button Content="Bevitel" HorizontalAlignment="Left" Margin="605,294,0,0" VerticalAlignment="Top" Click="Button_Add_Click"
 				Height="25" Width="88"/>
         <Button Content="Mentés" HorizontalAlignment="Left" HorizontalContentAlignment="Left" Margin="605,357,0,0" VerticalAlignment="Top" 
-				Click="Button_Save_Click" Height="25" Width="88"/>
+				Click="Button_Save_Click" Height="25" Width="88" />
     </Grid>
 </Window>
