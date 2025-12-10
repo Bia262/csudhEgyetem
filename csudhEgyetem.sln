@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "csudh", "csudh\csudh.csproj", "{67357A50-BB9E-4EA1-ADAC-855F4D52C87D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "csudhTests", "csudhTests\csudhTests.csproj", "{7A8502D9-6609-4448-A38A-334F0308CF7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IpcimWPF", "IpcimWPF\IpcimWPF.csproj", "{820F9108-7DB0-4987-83BF-3CE72FE8F0BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67357A50-BB9E-4EA1-ADAC-855F4D52C87D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67357A50-BB9E-4EA1-ADAC-855F4D52C87D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67357A50-BB9E-4EA1-ADAC-855F4D52C87D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67357A50-BB9E-4EA1-ADAC-855F4D52C87D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A8502D9-6609-4448-A38A-334F0308CF7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A8502D9-6609-4448-A38A-334F0308CF7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A8502D9-6609-4448-A38A-334F0308CF7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A8502D9-6609-4448-A38A-334F0308CF7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{820F9108-7DB0-4987-83BF-3CE72FE8F0BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{820F9108-7DB0-4987-83BF-3CE72FE8F0BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{820F9108-7DB0-4987-83BF-3CE72FE8F0BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{820F9108-7DB0-4987-83BF-3CE72FE8F0BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6B8F90E-07CD-42A3-A57E-C18B4BE1E95A}
+	EndGlobalSection
+EndGlobal
